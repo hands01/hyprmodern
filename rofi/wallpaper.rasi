@@ -1,0 +1,102 @@
+configuration {
+    show-icons: true;
+}
+
+* {
+    bg:          #111111;
+    bg-alt:      #1f1f1f;
+    selected-bg: #212121;
+    fg:          #ffffff;
+    
+    background-color: transparent;
+    text-color:       @fg;
+    font:             "JetBrainsMono Nerd Font 11";
+}
+
+window {
+    width:            780px;
+    height:           400px;
+    background-color: @bg;
+    border:           1px;
+    border-color:     #1a1a1a;
+    border-radius:    20px;
+    padding:          16px;
+}
+
+/* Split the window horizontally: Left (List) | Right (Preview) */
+mainbox {
+    orientation: horizontal;
+    children:    [ "left-panel", "icon-current-entry" ];
+    spacing:     16px;
+}
+
+/* Left Side: Search bar + File names */
+left-panel {
+    orientation: vertical;
+    children:    [ "inputbar", "listview" ];
+    spacing:     12px;
+    expand:      false;
+    width:       280px;
+}
+
+inputbar {
+    background-color: @bg-alt;
+    border-radius:    20px;
+    padding:          10px;
+    children:         [ "prompt", "entry" ];
+    spacing:          8px;
+}
+
+prompt {
+    text-color: @fg;
+    font:       "JetBrainsMono Nerd Font Bold 11";
+}
+
+entry {
+    placeholder:       "Search...";
+    placeholder-color: #888888;
+}
+
+listview {
+    lines:   10;
+    columns: 1;
+    spacing: 4px;
+    cycle:   true;
+}
+
+element {
+    padding:       8px 12px;
+    border-radius: 16px;
+}
+
+/* Hide the tiny inline icon next to each text item so only the big preview shows */
+element-icon {
+    enabled: false;
+}
+
+element-text {
+    vertical-align: 0.5;
+}
+
+/* Bold text for the currently active wallpaper from your cache */
+element normal.active,
+element alternate.active {
+    text-color: @fg;
+    font:       "JetBrainsMono Nerd Font Bold 11";
+}
+
+/* Highlight for the row your cursor is currently hovering over */
+element selected.normal,
+element selected.active {
+    background-color: @selected-bg;
+    text-color:       @fg;
+}
+
+/* Right Side: Large Wallpaper Preview */
+icon-current-entry {
+    expand:           true;
+    size:             500px;
+    border-radius:    16px;
+    background-color: @bg-alt;
+}
+

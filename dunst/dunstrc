@@ -1,0 +1,16 @@
+[global]
+    font = jetbrains-mono 11
+    origin = top-right
+    offset = (10, 10)
+    width = 320
+    frame_width = 1
+    frame_color = "#1a1a1a"
+    background = "#111111"
+    foreground = "#ffffff"
+    corner_radius = 12
+
+[urgency_normal]
+    background = "#111111"
+    foreground = "#ffffff"
+    timeout = 4
+

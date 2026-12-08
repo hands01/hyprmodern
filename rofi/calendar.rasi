@@ -1,0 +1,150 @@
+configuration {
+    font:                           "JetBrainsmono 11";
+    show-icons:                     false;
+	icon-theme: 					"Papirus";
+    display-drun: 					":";
+    drun-display-format:            "{name}";
+    threads:                        0;
+    scroll-method:                  0;
+    disable-history:                false;
+    fullscreen:                     false;
+	hide-scrollbar: 				true;
+	sidebar-mode: 					false;
+}
+
+window {
+    transparency:                   "real";
+    background-color:               #111111;
+    text-color:                     #ffffff;
+	border:							1px;
+    border-radius:                  20px;
+    border-color:					#1a1a1a;
+    width:                          384px;
+    location:                       north;
+    anchor:                         center;
+    x-offset:                       0;
+    y-offset:                       9;
+}
+
+prompt {
+    enabled: 						true;
+	padding: 						4px 4px 6px 6px;
+	background-color: 				#111111;
+	text-color: 					#ffffff;
+}
+
+textbox-prompt-colon {
+	expand: 						false;
+	str: 							"";
+    background-color:               #111111;
+    text-color:                     #ff0000;
+    padding:                        5px 0px 0px 4px;
+	font:							"JetBrainsMono 10";
+}
+
+inputbar {
+	children: 						[ textbox-prompt-colon, prompt ];
+    background-color: #111111;
+    text-color:                     #ffffff;
+    expand:                         false;
+    border:                  		0px 0px 1px 0px;
+    border-radius:                  20px;
+    border-color:                  	@selected;
+    margin:                         0px 0px 0px 0px;
+    padding:                        0px 0px 0px 0px;
+    position:                       center;
+}
+
+
+entry {
+    background-color:               #111111;
+    text-color:                     #ffffff;
+    placeholder-color:  #363636;
+    expand:                         true;
+    horizontal-align:               0;
+    placeholder:                    "Search";
+    blink:                          true;
+    padding:                        4px 0px 0px 0px;
+}
+
+case-indicator {
+    background-color:               #111111;
+    text-color:                     #ffffff;
+    spacing:                        0;
+}
+
+
+listview {
+    background-color:               #111111;
+    columns:                        9;
+    lines:							7;
+    spacing:                        5px;
+    cycle:                          true;
+    dynamic:                        true;
+    layout:                         vertical;
+}
+
+mainbox {
+    background-color:               #111111;
+    children:                       [ inputbar, listview ];
+    spacing:                       	5px;
+    padding:                        5px 5px 5px 5px;
+}
+
+element {
+    background-color:               #111111;
+    text-color:                     #ffffff;
+    orientation:                    horizontal;
+	border:							0px;
+    border-radius:                  16px;
+    border-color:					@selected;
+    padding:                        5px 5px 5px 5px;
+}
+
+element-icon {
+    size:                           24px;
+    border:                         0px;
+}
+
+element-text {
+    font:							"Jetbrainsmono 12";
+    expand:                         true;
+    horizontal-align:               0;
+    vertical-align:                 0;
+    margin:                         2px 0px 2px 2px;
+}
+
+element selected {
+    background-color:               #1f1f1f;
+    text-color:                     #ffffff;
+    border:                  		0px;
+    border-radius:                  20px;
+    border-color:                  	#262626;
+}
+
+element.active,
+element.selected.urgent {
+  background-color: @on;
+  text-color: #ff0000;
+  border-color: @on;
+}
+
+element.selected.urgent {
+  border-color: #ff0000;
+}
+
+element.urgent,
+element.selected.active {
+  background-color: @off;
+  text-color: #363636;
+  border-color: @off;
+}
+
+element.selected.active {
+  border-color: @selected;
+}
+
+element-text, element-icon {
+    background-color: inherit;
+    text-color:       #ffffff;
+}
