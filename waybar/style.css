@@ -24,11 +24,11 @@ window#waybar {
   background-color: #111111;
   border-radius: 20px;
   padding: 4px 14px;
-  margin-bottom: 4;
+  margin-bottom: 6;
   margin-left: 6;
   margin-right: 6;
-  margin-top: 0;
-  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.6);
+  margin-top: 4;
+  box-shadow: 0 0px 4px rgba(0, 0, 0, 0.6);
 }
 
 #second-island {
@@ -110,11 +110,11 @@ window#waybar {
     color: #ffffff;
     padding-right: 14px;
     padding-left: 14px;
-    margin-bottom: 4;
+    margin-bottom: 6;
     margin-left: 6;
     margin-right: 6;
-    margin-top: 0;
-    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.6);
+    margin-top: 6;
+    box-shadow: 0 0px 4px rgba(0, 0, 0, 0.6);
 }
 
 #custom-lock {
